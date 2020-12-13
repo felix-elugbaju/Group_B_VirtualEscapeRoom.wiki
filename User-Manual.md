@@ -1,13 +1,61 @@
-# User Manual 
+# User Manual
 
 ## Table of Contents
 
-TODO: Expand on these topics
+- [Introduction](#introduction)
 
-- [Moving Stages & How to Escape]
+- [Moving Stages & How to Escape](#moving-stages--how-to-escape)
 
-- [Menu Navigation]
+- [Menu Navigation](#menu-navigation)
 
-- [Solving Puzzles]
+- [Solving Puzzles](#solving-puzzles)
 
-- TODO: Add more if necessary
+## Introduction
+
+You will play as a person locked in a room filled with interesting objects (tables, letters, clocks, graffiti, etc.) that you can freely interact with. Each object and its distinct features conceal puzzles, riddles, and hidden messages in the room. You will have to examine objects, gather hints, and piece clues together in order to gain access to a key or code that will open the lock on the door. The key objective of the game is to overcome diverse challenges in order to leave the room through an unlocked door.
+
+Opening one door will lead to a different room with a distinctively different set of objects, interactions, and challenges. Challenges in each room are more difficult than the previously cleared rooms. The game will end when you solve all the mysteries in all rooms and leaves through the grand door of the final room.
+
+The game is text based, and is played by entering commands, sometimes followed by arguments. Some helpful commands will be printed at the beginning of the game.
+
+## Moving Stages & How to Escape
+
+You will need to solve the room's puzzles in order to proceed to the next room, or finish the game in the case of the final room. When entering a room initially, you'll see a description of the room, as well as some items in that room. You can interact with the items in the room by typing commands. To escape a room, you'll need to acquire a key, which will be hidden behind puzzles. Instructions for puzzles will appear when the puzzle is triggered. Rooms might require multiple puzzles to be solved in order to get a key.
+
+## Menu navigation
+
+### Object interaction
+
+You can interact with the items with each of the following commands:
+
+- `look`: Show different information based on the current stage
+
+- `examine`: Show detailed info about the object
+
+- `go`: Moves the player to a room (if possible)
+
+- `get`: Moves an item into your bag
+
+- `use`: Try to make use of an object in your bag
+
+- `open`: Attempt to open a door
+
+- `read`: Attempt to read a letter
+
+### Other Commands
+
+- `look around`: Prints a list of items in the current room
+
+- `help`: Prints a list of available commands and descriptions
+
+- `ask help`: Same as `help`
+
+- `hint`: Prints a useful hint relevant to the current room
+
+- `bag`: Prints the current contents of your bag
+
+- `quit`: Immediately terminates the program
+
+## Solving Puzzles
+
+Puzzles are sections of the game which are triggered by room and object specific actions. Once a puzzle is triggered, an attempt can be made at a solution. Multiple attempts can be made, in case a previous attempt is unsuccessful. Each puzzle has its own set of commands necessary to interact with it.

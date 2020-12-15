@@ -20,32 +20,32 @@ As specified in the `README`, TODO: COPY AND PASTE
 This datatype represents what "type" of [object](#Objects) exists in the application.\
 There are 7 types of objects in this application.
 
-* type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.\
-* type `visible_object` - Corresponds to visible object in which the user may observe via the [Look Around Command](#cmd).\
+* type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.
+* type `visible_object` - Corresponds to visible object in which the user may observe via the [Look Around Command](#cmd).
 * type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
-commands, which are given in the parent object's [detailed_description](#LINK).\
-* type `usable object` - Corresponds to objects that are [usable](#LINK).\
-* type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The &nbsp;&nbsp;&nbsp;&nbsp;physical puzzles are either of type `visible_object` or type `hidden_object`.\
-* type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.\
+commands, which are given in the parent object's [detailed_description](#LINK).
+* type `usable object` - Corresponds to objects that are [usable](#LINK).
+* type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`.
+* type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.
 * type `actor` - This is the abstraction of the user. The primary use of this object is to track which `location` the user is in.
 
 <a name = "State_t"></a>
 ### The `state_t` datatype
 
-This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.
+This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.\
 These states are as follows:
 
-`open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#cmd) &nbsp;&nbsp;&nbsp;&nbsp;from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
+* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#cmd) &nbsp;&nbsp;&nbsp;&nbsp;from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
 
-`confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
+* `confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
 
-`solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the user, the state is to be changed to `solved`.
+* `solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the user, the state is to be changed to `solved`.
 
-`hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `visible` state after completion of all the puzzle for its corresponding stage. If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the `get` command.
+* `hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `visible` state after completion of all the puzzle for its corresponding stage. If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the `get` command.
 
-`used` or `unused` - These states are only valid for hints for puzzles. If the user [asks for a hint](#link) when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user receives. 
+* `used` or `unused` - These states are only valid for hints for puzzles. If the user [asks for a hint](#link) when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user receives. 
 
-`regular` - This state is a generic state that has no physical significance or meaning.
+* `regular` - This state is a generic state that has no physical significance or meaning.
 
 # <a name="Objects"></a>
 ## The Object Structure

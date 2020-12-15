@@ -11,13 +11,14 @@
 ### The `type_t` datatype
 
 This datatype is an enum which represents what "type" of [object](#LINK) exists in the application.\
-There are `7` types of objects in this application.\
+There are 7 types of objects in this application.\
 type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.\
 type `visible_object` - Corresponds to [visible object](#LINK) in which the user may observe via the [Look Around Command](#LINK).\
-type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional commands, which are given in the parent object's [detailed_description](#LINK).\
-type `usable object` - Corresponds to objects that are [usable](#LINK).
-type `puzzle`\
-
+type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional\
+    commands, which are given in the parent object's [detailed_description](#LINK).\
+type `usable object` - Corresponds to objects that are [usable](#LINK).\
+type `puzzle` - Corresponds to the abstract puzzle, that is either solved, or unsolved. Note this differs from the physical\
+puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`\
 
 # <a name="Objects"></a>
 ## The Object Structure

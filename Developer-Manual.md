@@ -13,7 +13,10 @@
 This datatype is an enum which represents what "type" of [object](#LINK) exists in the application.
 There are `7` types of objects in this application. 
 type `location` - corresponds to a [stage](#LINK) in which the user is permissible to visit  
+type `hidden_object` - corresponds to an object that is not TODO: EDIT THIS
 type `visible_object` - corresponds to [visible object](#LINK) in which the user may observe via the [Look Around Command](#LINK)
+type `usable object` - corresponds to objects that are usable. Most often, these are keys, and are used via the [Use Command](#LINK)
+type puzze
 
 
 # <a name="Objects"></a>

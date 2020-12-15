@@ -66,7 +66,7 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 After launching the application, the user is taken to a main menu where they have a choice of executing 11 commands. The input that the user provides is then sent to `parse_and_execute(char * input)` function defined in the `parsenexec.c` file. First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
 
 <a name = "cmd"></a>
-### commands
+### Commands
 
 * `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will have its `detailed description` displayed. Return Values: Null
 
@@ -74,11 +74,16 @@ After launching the application, the user is taken to a main menu where they hav
 
 * `go` - Description: Invokes `execute_go(const char *arg)` which will change the `location` of the `actor` to that of `arg` if the following conditions are met: 1) There exists an `object` with its `tag` equal to `arg`. 2) The `type` of that object is of type `location`. 3) The new location is different than the `location` of the `actor`. 4) The state of the current location is `unrestricted`. Return Values: Null
 
-* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`(#link). In order for an object to be "moved" it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. Return Values: Null 
+* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`(#link). In order for an object to be "moved" it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. The default value of the `location` of all objects with type `usable_object` is otherwise NULL. Return Values: Null 
 
 <a name = "use"></a>
-* `use` - Description: Invokes `execute_use(const char *arg)` which will check that an object which has a `tag` equal to `arg` is of type `usable_object`, and that the object is in the user's `bag` (See `get` function above).
+* `use` - Description: Invokes `execute_use(const char *arg)` which will check that an object which has a `tag` equal to `arg`, is of type `usable_object`, and that the object is in the user's `bag` (See `get` function above). Return Values: Null
 
+* `open` - Description: Invokes `execute_open(const char *arg)` which will check that an object which has a `tag` equal to `arg`, has a `location` equal to that of the `actor`, as well as a state of being `open`. If so, then the current `location` that the `actor` is in will change its state from `confined` (its default) to `unrestricted`. Return Values: Null
+
+* `bag` - Description: Invokes `execute_check(void)` which invokes a helper function `list_objects_at_location(player, usable_object)` which determines the objects that are of type `usable_object` that have the same `location` of that as the `player`, which is an object of type `actor`. In order to change the `location` of the object, see the `get` command.
+
+* 
 
 
 

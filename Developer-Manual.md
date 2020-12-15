@@ -37,7 +37,7 @@ To clean the automatically created object and binary files, enter "make clean" w
 This datatype represents what "type" of [object](#Objects) exists in the application.\
 There are 7 types of objects in this application.
 
-* type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.
+* type `location` - Corresponds to a stage in which the user is permissible to visit.
 * type `visible_object` - Corresponds to visible object in which the user may observe via the [Look Around Command](#cmd).
 * type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
 commands, which are given in the parent object's [detailed_description](#Objects).
@@ -60,7 +60,7 @@ These states are as follows:
 
 * `hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `visible` state after completion of all the puzzle for its corresponding stage. If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the `get` command.
 
-* `used` or `unused` - These states are only valid for hints for puzzles. If the user [asks for a hint](#link) when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user receives. 
+* `used` or `unused` - These states are only valid for hints for puzzles. If the user asks for a hint when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user receives. 
 
 * `regular` - This state is a generic state that has no physical significance or meaning.
 
@@ -72,7 +72,7 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 * `const char *tag` - This string is used as the sort form of the `description` field. In order to interact with an object, the user must enter a command in the terminal, and use the object's `tag` as an argument. Example usage: `use <silver_key>` where the user is to `use` an object that has the tag of `silver_key`. 
 * `type_t type` - This field specifies the object's [type](#type_t).
 * `state_t state` - This field specifies the object's [state](#State_t).
-* `const char *detailed_description` - This string is returned when the user [examines](#cmd) it. This string is to provide detail about the object, which may be a clue to solving a puzzle. If the object is of type [hint](#LINK), then this field must be used as a hint for a particular puzzle.
+* `const char *detailed_description` - This string is returned when the user [examines](#cmd) it. This string is to provide detail about the object, which may be a clue to solving a puzzle. If the object is of type hint, then this field must be used as a hint for a particular puzzle.
 * `struct object location` - This field is used to determine which [location](#type_t) the object is located in. The object must exist in one, and only one location.
 
 <a name ="play"></a>
@@ -103,7 +103,7 @@ First, the input is separated into tokens, whitespace as a delimiter. Typical in
 
 * `go` - Description: Invokes `execute_go(const char *arg)` which will change the `location` of the `actor` to that of `arg` if the following conditions are met: 1) There exists an `object` with its `tag` equal to `arg`. 2) The `type` of that object is of type `location`. 3) The new location is different than the `location` of the `actor`. 4) The state of the current location is `unrestricted`. Return Values: Null
 
-* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`(#link). In order for an object to be "moved" it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. The default value of the `location` of all objects with type `usable_object` is otherwise NULL. Return Values: Null 
+* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`. In order for an object to be "moved" it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. The default value of the `location` of all objects with type `usable_object` is otherwise NULL. Return Values: Null 
 
 <a name = "use"></a>
 * `use` - Description: Invokes `execute_use(const char *arg)` which will check that an object which has a `tag` equal to `arg`, is of type `usable_object`, and that the object is in the user's `bag` (See `get` function above). Return Values: Null

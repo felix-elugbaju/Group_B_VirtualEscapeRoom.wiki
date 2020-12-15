@@ -32,9 +32,16 @@ These states are as follows:
 `confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move\
 &nbsp;&nbsp;&nbsp;&nbsp; from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
 
-`solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the\ &nbsp;&nbsp;&nbsp;&nbsp;user, the state is to be changed to `solved`.
+`solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the\
+&nbsp;&nbsp;&nbsp;&nbsp;user, the state is to be changed to `solved`.
 
+`hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `visible` state after completion of all the puzzle for its corresponding stage.\
+&nbsp;&nbsp;&nbsp;&nbsp;If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the\
+&nbsp;&nbsp;&nbsp;&nbsp;`get` command.
 
+`used` or `unused` - These states are only valid for hints for puzzles. If the user [asks for a hint](#link) when they are solving a puzzle, the puzzle's corresponding hint will\
+&nbsp;&nbsp;&nbsp;&nbsp;change from state `unused` (default)  to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user\
+&nbsp;&nbsp;&nbsp;&nbsp;receives. 
 
 
 # <a name="Objects"></a>

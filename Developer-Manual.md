@@ -50,7 +50,7 @@ These states are as follows:
 
 An 'object' datatype is comprised of 6 fields. In order, they are:
 * `const char *description` - If this is a [visible object](#type_t) type, then this is the description returned via the [look around](#cmd) command.
-* `const char *tag` - This string is used as the short form of the `description` field. In order to interact with an object, the user must enter a command in the terminal, and use the object's `tag` as an argument. Example usage: `use <silver_key>` where the user is to `use` an object that has the tag of `silver_key`. 
+* `const char *tag` - This string is used as the sort form of the `description` field. In order to interact with an object, the user must enter a command in the terminal, and use the object's `tag` as an argument. Example usage: `use <silver_key>` where the user is to `use` an object that has the tag of `silver_key`. 
 * `type_t type` - This field specifies the object's [type](#type_t).
 * `state_t state` - This field specifies the object's [state](#State_t).
 * `const char *detailed_description` - This string is returned when the user [examines](#cmd) it. This string is to provide detail about the object, which may be a clue to solving a puzzle. If the object is of type [hint](#LINK), then this field must be used as a hint for a particular puzzle.
@@ -66,12 +66,14 @@ After launching the application, the user is taken to a main menu where they hav
 <a name = "cmd"></a>
 ### commands
 
-* The `look command` - This is managed by the `execute_look(const char *arg)` function located in 
+* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will be revealed.
+
+* `examine` - Usage: `examine <tag>` - returns the `detailed_description` of an `object`
+
+* `get` -
 
 
 
-
-0. 
 
 This source code of this project is split into 6 parts:
 

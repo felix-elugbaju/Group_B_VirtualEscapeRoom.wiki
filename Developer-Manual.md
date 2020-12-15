@@ -35,7 +35,7 @@ commands, which are given in the parent object's [detailed_description](#LINK).
 This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.\
 These states are as follows:
 
-* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#cmd) &nbsp;&nbsp;&nbsp;&nbsp;from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
+* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#cmd) from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
 
 * `confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
 
@@ -68,11 +68,13 @@ After launching the application, the user is taken to a main menu where they hav
 <a name = "cmd"></a>
 ### commands
 
-* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will be revealed. Return Values: Null
+* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will have its `detailed description` displayed. Return Values: Null
 
-* `examine` - Description: Invokes `execute_examine(const char *arg)` which returns the `detailed_description` of an `object` with its `tag` equal to `arg`. Return Values: Null 
+* `examine` - Description: Invokes `execute_examine(const char *arg)` which prints the `detailed_description` of an `object` with that has its `tag` equal to `arg`. Return Values: Null 
 
-* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object into the user's [bag](#link). In order for an object to be "moved" it must be a `usable_object` type. 
+* `go` - Description: Invokes `execute_go(const char *arg)` which will change the `location` of the `actor` to that of `arg` if the following conditions are met: 1) There exists an `object` with its `tag` equal to `arg`. 2) The `type` of that object is of type `location`. 3) The new location is different than the `location` of the `actor`. 4) The state of the current location is `unrestricted`. Return Values: Null
+
+* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a tag equal to `arg` into the user's [bag](#link). In order for an object to be "moved" it must be a `usable_object` type. An object is `moved` via setting its `location` to that of the `actor`. Return Values: Null 
 
 
 

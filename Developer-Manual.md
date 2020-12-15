@@ -52,7 +52,7 @@ commands, which are given in the parent object's [detailed_description](#Objects
 This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.\
 These states are as follows:
 
-* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#cmd) from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
+* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [go](#cmd) from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
 
 * `confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
 
@@ -79,26 +79,20 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 
 ## Game Mechanics
 
+For a broad overview of the mechanics of this game, please see the [User Wiki](#LINK)
+
 ### The `main()` function
-
-
-
-
-
-
-
-
-
-
-
-
+The main function will run a continuous loop that will run as long as one of the `locations` has a state of `confined`, and as long as the user does not enter the `quit` command. If the program is unable to access the user input, then the application will quit and exit graciously.
 
 <a name = "CLI"></a>
 ## The Command Line Interface
 
 ### Parsing User Input
 
-After launching the application, the user is taken to a main menu where they have a choice of executing 10 commands. The input that the user provides is then sent to `parse_and_execute(char * input)` function defined in the `parsenexec.c` file. First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
+After launching the application, the user is taken to a main menu where they have a choice of executing 10 commands. This input is received from the `get_input(void)` function.\
+The input that the user provides is then sent to `parse_and_execute(char * input)` function.\
+`parse_and_execute(char * input)`
+First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
 
 <a name = "cmd"></a>
 ### Commands
@@ -120,37 +114,4 @@ After launching the application, the user is taken to a main menu where they hav
 
 * `help` - Description: Invokes `execute_help(void)` which prints out a table of the common commands a user may enter. Return Values: Null
 
-* `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may go to. 
-
-
-
-This source code of this project is split into 6 parts:
-
-1. `main.c`: Main file
-
-Contains the all-important main function, as well as the input prompt and a game cleared checker. The main functions contains the main game loop, get and act player input, then check if the level is cleared.
-
-2. `object`: Object definitions
-
-Contains type definitions, as well as information about items in the game, through the global `objs` object array.
-
-3. `arghandling`: Argument handling
-
-Contains functions to identify which objects some actions refer to.
-
-4. `execution`: Action execution definitions
-
-Contains functions act on the actions as provided by the user, such as opening doors (`execute_open`), using items (`execute_use`), and printing a help message (`execute_help`).
-
-5. `helper`: Helper functions
-
-Contains functions useful for the entire program, such as printing and tallying the objects at a given location of a given type (`list_objects_at_location`)
-
-6. `parsenexec`: Parser and action executor
-
-Contains functions to parse user input and execute the actions given, by matching on the tokens given in the input.
-
-7. `puzzle`: Puzzle logic
-
-Contains functions which run the various puzzles throughout the game.
-
+* `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may go. 

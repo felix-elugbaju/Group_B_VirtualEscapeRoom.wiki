@@ -25,7 +25,9 @@ type `visible_object` - Corresponds to visible object in which the user may obse
 type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
 commands, which are given in the parent object's [detailed_description](#LINK).\
 type `usable object` - Corresponds to objects that are [usable](#LINK).\
-type `puzzle` - This datatype corresponds to an abstract puzzle, that must be in the solved [state](#State_t). Note this differs from the physical puzzle that the user sees. The &nbsp;&nbsp;&nbsp;&nbsp;physical puzzles are either of type `visible_object` or type `hidden_object`.
+type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The &nbsp;&nbsp;&nbsp;&nbsp;physical puzzles are either of type `visible_object` or type `hidden_object`.
+type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.
+type `actor` - This is the abstraction of the user. The primary use of this object is to track which `location` the user is in.
 
 <a name = "State_t"></a>
 ### The `state_t` datatype
@@ -66,11 +68,11 @@ After launching the application, the user is taken to a main menu where they hav
 <a name = "cmd"></a>
 ### commands
 
-* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will be revealed.
+* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will be revealed. Return Values: Null
 
-* `examine` - Usage: `examine <tag>` - returns the `detailed_description` of an `object`
+* `examine` - Description: Invokes `execute_examine(const char *arg)` which returns the `detailed_description` of an `object` with its `tag` equal to `arg`. Return Values: Null 
 
-* `get` -
+* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object into the user's [bag](#link). In order for an object to be "moved" it must be a `usable_object` type. 
 
 
 

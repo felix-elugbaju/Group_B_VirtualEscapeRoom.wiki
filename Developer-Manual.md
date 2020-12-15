@@ -8,6 +8,7 @@
 #<a name ="Types"></a>
 ## Preliminary DataTypes
 
+<a name = "type_t"></a>
 ### The `type_t` datatype
 
 This datatype represents what "type" of [object](#LINK) exists in the application.\
@@ -43,12 +44,13 @@ These states are as follows:
 &nbsp;&nbsp;&nbsp;&nbsp;change from state `unused` (default)  to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user\
 &nbsp;&nbsp;&nbsp;&nbsp;receives. 
 
+`regular` - This state is a generic state that has no physical significance or meaning.
 
 # <a name="Objects"></a>
 ## The Object Structure
 
 An 'object' datatype is comprised of 6 fields. In order, they are:
-* `const char *description` - If this is a [visible object](#www.google.com) type, then this is the description returned via the [look around](#www.google.com) command.
+* `const char *description` - If this is a [visible object](#type_t) type, then this is the description returned via the [look around](#www.google.com) command.
 * `const char *tag` - 
 
 

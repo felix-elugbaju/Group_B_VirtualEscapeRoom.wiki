@@ -79,7 +79,7 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 
 ## Game Mechanics
 
-For a broad overview of the mechanics of this game, please see the [User Wiki](#LINK)
+For a broad overview of the mechanics of this game, please see the [User Manual](#https://github.com/felix-elugbaju/Group_B_VirtualEscapeRoom/wiki/User-Manual)
 
 ### The `main()` function
 The main function will run a continuous loop that will run as long as one of the `locations` has a state of `confined`, and as long as the user does not enter the `quit` command. If the program is unable to access the user input, then the application will quit and exit graciously.

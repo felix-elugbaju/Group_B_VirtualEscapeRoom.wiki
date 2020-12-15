@@ -1,9 +1,15 @@
 # The Developer Manual
 
 # Table of Contents
-1. [Preliminary DataTypes](#LINK)
-2. [The Object Structure](#Objects)
-3. [ ]( )
+1. [Build Instructions](#Build)
+2. [Preliminary DataTypes](#Types)
+3. [The Object Structure](#Objects)
+3. [The Command Line Interface](#CLI)
+
+<a name = "Build"></a>
+## Build instructions
+
+As specified in the `README`, TODO: COPY AND PASTE
 
 #<a name ="Types"></a>
 ## Preliminary DataTypes
@@ -43,8 +49,18 @@ These states are as follows:
 ## The Object Structure
 
 An 'object' datatype is comprised of 6 fields. In order, they are:
-* `const char *description` - If this is a [visible object](#type_t) type, then this is the description returned via the [look around](#www.google.com) command.
-* `const char *tag` - 
+* `const char *description` - If this is a [visible object](#type_t) type, then this is the description returned via the [look around](#LINK) command.
+* `const char *tag` - This string is used as the short form of the `description` field. In order to interact with an object, the user must enter a command in the terminal, and use the object's `tag` as an argument. Example usage: `use <silver_key>` where the user is to `use` an object that has the tag of `silver_key`. 
+* `type_t type` - This field specifies the object's [type](#type_t).
+* `state_t state` - This field specifies the object's [state](#State_t).
+* `const char *detailed_description` - This string is returned when the user [examines](#LINK) it. This string is to provide detail about the object, which may be a clue to solving a puzzle. If the object is of type [hint](#LINK), then this field must be used as a hint for a particular puzzle.
+* `struct object location` - This field is used to determine which [location](#type_t) the object is located in. The object must exist in one, and only one location.
+
+<a name = "CLI"></a>
+## The Command Line Interface
+
+
+
 
 
 0. 
@@ -79,6 +95,3 @@ Contains functions to parse user input and execute the actions given, by matchin
 
 Contains functions which run the various puzzles throughout the game.
 
-## Build instructions
-
-Refer to the `README` for how to build and run this game.

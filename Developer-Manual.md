@@ -4,7 +4,9 @@
 1. [Build Instructions](#Build)
 2. [Preliminary DataTypes](#Types)
 3. [The Object Structure](#Objects)
-3. [The Command Line Interface](#CLI)
+4. [Game Mechanics](#Play)
+5. [The Command Line Interface](#CLI)
+
 
 <a name = "Build"></a>
 ## Build instructions
@@ -73,6 +75,24 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 * `const char *detailed_description` - This string is returned when the user [examines](#cmd) it. This string is to provide detail about the object, which may be a clue to solving a puzzle. If the object is of type [hint](#LINK), then this field must be used as a hint for a particular puzzle.
 * `struct object location` - This field is used to determine which [location](#type_t) the object is located in. The object must exist in one, and only one location.
 
+<a name ="play"></a>
+
+## Game Mechanics
+
+### The `main()` function
+
+
+
+
+
+
+
+
+
+
+
+
+
 <a name = "CLI"></a>
 ## The Command Line Interface
 
@@ -101,9 +121,6 @@ After launching the application, the user is taken to a main menu where they hav
 * `help` - Description: Invokes `execute_help(void)` which prints out a table of the common commands a user may enter. Return Values: Null
 
 * `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may go to. 
-
-
-
 
 
 

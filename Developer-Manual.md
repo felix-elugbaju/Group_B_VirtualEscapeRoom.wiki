@@ -63,7 +63,7 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 
 ### Parsing User Input
 
-After launching the application, the user is taken to a main menu where they have a choice of executing 11 commands. The input that the user provides is then sent to `parse_and_execute(char * input)` function defined in the `parsenexec.c` file. First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
+After launching the application, the user is taken to a main menu where they have a choice of executing 10 commands. The input that the user provides is then sent to `parse_and_execute(char * input)` function defined in the `parsenexec.c` file. First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
 
 <a name = "cmd"></a>
 ### Commands
@@ -81,9 +81,14 @@ After launching the application, the user is taken to a main menu where they hav
 
 * `open` - Description: Invokes `execute_open(const char *arg)` which will check that an object which has a `tag` equal to `arg`, has a `location` equal to that of the `actor`, as well as a state of being `open`. If so, then the current `location` that the `actor` is in will change its state from `confined` (its default) to `unrestricted`. Return Values: Null
 
-* `bag` - Description: Invokes `execute_check(void)` which invokes a helper function `list_objects_at_location(player, usable_object)` which determines the objects that are of type `usable_object` that have the same `location` of that as the `player`, which is an object of type `actor`. In order to change the `location` of the object, see the `get` command.
+* `bag` - Description: Invokes `execute_check(void)` which invokes a helper function `list_objects_at_location(player, usable_object)` which determines the objects that are of type `usable_object` that have the same `location` of that as the `player`, which is an object of type `actor`. In order to change the `location` of the object, see the `get` command. Return Values: Null
 
-* 
+* `help` - Description: Invokes `execute_help(void)` which prints out a table of the common commands a user may enter. Return Values: Null
+
+* `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may go to. 
+
+
+
 
 
 

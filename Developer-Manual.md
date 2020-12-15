@@ -23,8 +23,8 @@ There are 7 types of objects in this application.
 * type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.
 * type `visible_object` - Corresponds to visible object in which the user may observe via the [Look Around Command](#cmd).
 * type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
-commands, which are given in the parent object's [detailed_description](#LINK).
-* type `usable object` - Corresponds to objects that are [usable](#LINK).
+commands, which are given in the parent object's [detailed_description](#Objects).
+* type `usable_object` - Corresponds to objects that are [usable](#use).
 * type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`.
 * type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.
 * type `actor` - This is the abstraction of the user. The primary use of this object is to track which `location` the user is in.
@@ -74,7 +74,10 @@ After launching the application, the user is taken to a main menu where they hav
 
 * `go` - Description: Invokes `execute_go(const char *arg)` which will change the `location` of the `actor` to that of `arg` if the following conditions are met: 1) There exists an `object` with its `tag` equal to `arg`. 2) The `type` of that object is of type `location`. 3) The new location is different than the `location` of the `actor`. 4) The state of the current location is `unrestricted`. Return Values: Null
 
-* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a tag equal to `arg` into the user's [bag](#link). In order for an object to be "moved" it must be a `usable_object` type. An object is `moved` via setting its `location` to that of the `actor`. Return Values: Null 
+* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`(#link). In order for an object to be "moved" it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. Return Values: Null 
+
+<a name = "use"></a>
+* `use` - Description: Invokes `execute_use(const char *arg)` which will check that an object which has a `tag` equal to `arg` is of type `usable_object`, and that the object is in the user's `bag` (See `get` function above).
 
 
 

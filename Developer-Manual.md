@@ -26,9 +26,10 @@ type `puzzle` - This datatype corresponds to an abstract puzzle, that must be in
 
 This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.
 These states are as follows:
-`open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the &nbsp;&nbsp;&nbsp;&nbsp; user to successfully [move](#link) from one `location` to another. Conversely, the `closed` state prohibits  the user will from doing so.
 
- 
+`open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#link) &nbsp;&nbsp;&nbsp;&nbsp;from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
+
+`confined` or `unrestricted` - 
 
 
 

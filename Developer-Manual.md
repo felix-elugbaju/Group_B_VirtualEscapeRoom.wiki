@@ -15,8 +15,8 @@ There are 7 types of objects in this application.
 
 type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.\
 type `visible_object` - Corresponds to [visible object](#LINK) in which the user may observe via the [Look Around Command](#LINK).\
-type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional\
-&nbsp;&nbsp;&nbsp;&nbsp;commands, which are given in the parent object's [detailed_description](#LINK).\
+type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
+commands, which are &nbsp;&nbsp;&nbsp;&nbsp;given in the parent object's [detailed_description](#LINK).\
 type `usable object` - Corresponds to objects that are [usable](#LINK).\
 type `puzzle` - This datatype corresponds to an abstract puzzle, that must be in the solved [state](#State_t). Note this differs from the physical\
 &nbsp;&nbsp;&nbsp;&nbsp;puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`.

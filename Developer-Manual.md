@@ -1,16 +1,30 @@
 # The Developer Manual
 
 # Table of Contents
-1. [The Object Structure](#Objects)
-2. [ ]( )
+1. [Preliminary DataTypes](#LINK)
+2. [The Object Structure](#Objects)
+3. [ ]( )
+
+#<a name ="Types"></a>
+## Preliminary DataTypes
+
+### The `type_t` datatype
+
+This datatype is an enum which represents what "type" of [object](#LINK) exists in the application.
+There are `7` types of objects in this application. 
+type `location` - corresponds to a [stage](#LINK) in which the user is permissible to visit  
+type `visible_object` - corresponds to [visible object](#LINK) in which the user may observe via the [Look Around Command](#LINK)
 
 
 # <a name="Objects"></a>
 ## The Object Structure
 
-An obje
+An 'object' datatype is comprised of 6 fields. In order, they are:
+* `const char *description` - If this is a [visible object](#www.google.com) type, then this is the description returned via the [look around](#www.google.com) command.
+* `const char *tag` - 
 
 
+0. 
 
 This source code of this project is split into 6 parts:
 

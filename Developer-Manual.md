@@ -9,7 +9,22 @@
 <a name = "Build"></a>
 ## Build instructions
 
-As specified in the `README`, TODO: COPY AND PASTE
+As specified in the `README`
+
+In order to compile the program:
+
+Open the command prompt
+
+Navigate to the root directory of the project
+
+Enter "make executable" or "make all" (without the quotes) into the command line
+
+Navigate to the bin directory by entering "cd bin"
+
+The application may now be run by entering "./VER.exe" into the command line
+
+To clean the automatically created object and binary files, enter "make clean" while inside the root directory
+
 
 <a name ="Types"></a>
 ## Preliminary DataTypes

@@ -19,8 +19,7 @@ type `visible_object` - Corresponds to [visible object](#LINK) in which the user
 type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
 commands, which are &nbsp;&nbsp;&nbsp;&nbsp;given in the parent object's [detailed_description](#LINK).\
 type `usable object` - Corresponds to objects that are [usable](#LINK).\
-type `puzzle` - This datatype corresponds to an abstract puzzle, that must be in the solved [state](#State_t). Note this differs from the physical\
-&nbsp;&nbsp;&nbsp;&nbsp;puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`.
+type `puzzle` - This datatype corresponds to an abstract puzzle, that must be in the solved [state](#State_t). Note this differs from the physical puzzle that the user sees. The &nbsp;&nbsp;&nbsp;&nbsp;physical puzzles are either of type `visible_object` or type `hidden_object`.
 
 <a name = "State_t"></a>
 ### The `state_t` datatype
@@ -33,8 +32,7 @@ These states are as follows:
 `confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move\
 &nbsp;&nbsp;&nbsp;&nbsp; from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
 
-`solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the\
-&nbsp;&nbsp;&nbsp;&nbsp;user, the state is to be changed to `solved`.
+`solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the &nbsp;&nbsp;&nbsp;&nbsp;user, the state is to be changed to `solved`.
 
 `hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `visible` state after completion of all the puzzle for its corresponding stage.\
 &nbsp;&nbsp;&nbsp;&nbsp;If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the\

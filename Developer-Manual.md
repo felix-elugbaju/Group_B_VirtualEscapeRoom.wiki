@@ -25,8 +25,8 @@ type `visible_object` - Corresponds to visible object in which the user may obse
 type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
 commands, which are given in the parent object's [detailed_description](#LINK).\
 type `usable object` - Corresponds to objects that are [usable](#LINK).\
-type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The &nbsp;&nbsp;&nbsp;&nbsp;physical puzzles are either of type `visible_object` or type `hidden_object`.
-type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.
+type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The &nbsp;&nbsp;&nbsp;&nbsp;physical puzzles are either of type `visible_object` or type `hidden_object`.\
+type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.\
 type `actor` - This is the abstraction of the user. The primary use of this object is to track which `location` the user is in.
 
 <a name = "State_t"></a>

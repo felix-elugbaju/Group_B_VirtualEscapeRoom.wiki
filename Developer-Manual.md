@@ -29,7 +29,10 @@ These states are as follows:
 
 `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [move](#link) &nbsp;&nbsp;&nbsp;&nbsp;from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
 
-`confined` or `unrestricted` - 
+`confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move\
+&nbsp;&nbsp;&nbsp;&nbsp; from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
+
+`solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the\ &nbsp;&nbsp;&nbsp;&nbsp;user, the state is to be changed to `solved`.
 
 
 

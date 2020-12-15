@@ -61,11 +61,10 @@ An 'object' datatype is comprised of 6 fields. In order, they are:
 
 ### Parsing User Input
 
-After launching the application, the user is taken to a main menu where they have a choice of executing 11 commands. The input that the user provides is then sent to `parse_and_execute(char * input)` function defined in the `parsenexec.c` file. First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. As mentioned above, there are currently 11 different commands that can be executed.
+After launching the application, the user is taken to a main menu where they have a choice of executing 11 commands. The input that the user provides is then sent to `parse_and_execute(char * input)` function defined in the `parsenexec.c` file. First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
 
 <a name = "cmd"></a>
 ### commands
-
 
 * The `look command` - This is managed by the `execute_look(const char *arg)` function located in 
 

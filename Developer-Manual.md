@@ -10,7 +10,7 @@
 
 ### The `type_t` datatype
 
-This datatype is an enum which represents what "type" of [object](#LINK) exists in the application.\
+This datatype represents what "type" of [object](#LINK) exists in the application.\
 There are 7 types of objects in this application.
 
 type `location` - Corresponds to a [stage](#LINK) in which the user is permissible to visit.\
@@ -22,9 +22,15 @@ type `puzzle` - This datatype corresponds to an abstract puzzle, that must be in
 &nbsp;&nbsp;&nbsp;&nbsp;puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`.
 
 <a name = "State_t"></a>
-## The `state_t` datatype
+### The `state_t` datatype
 
-This datatype is an enum which represents what is the present "state" of the [object](#LINK) of interest in the application.\
+This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.
+These states are as follows:
+`open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the &nbsp;&nbsp;&nbsp;&nbsp; user to successfully [move](#link) from one `location` to another. Conversely, the `closed` state prohibits  the user will from doing so.
+
+ 
+
+
 
 
 # <a name="Objects"></a>

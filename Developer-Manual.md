@@ -34,7 +34,7 @@ To clean the automatically created object and binary files, enter "make clean" w
 <a name = "type_t"></a>
 ### The `type_t` datatype
 
-This datatype represents what "type" of [object](#Objects) exists in the application.\
+This data type represents what "type" of [object](#Objects) exists in the application.\
 There are 7 types of objects in this application.
 
 * type `location` - Corresponds to a stage in which the user is permissible to visit.
@@ -43,33 +43,33 @@ There are 7 types of objects in this application.
 commands, which are given in the parent object's [detailed_description](#Objects).
 * type `usable_object` - Corresponds to objects that are [usable](#use).
 * type `puzzle` - This corresponds to an abstraction of a puzzle found in the game that must be in the solved [state](#State_t) in order to move from stage to stage. Note this differs from the physical puzzle that the user sees. The physical puzzles are either of type `visible_object` or type `hidden_object`.
-* type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`.
+* type `hint` - This is an additional piece of advice that may be accessed in order to help solve a `puzzle`. Using one or more hints reduces the reward for a player for that stage only.
 * type `actor` - This is the abstraction of the user. The primary use of this object is to track which `location` the user is in.
 
 <a name = "State_t"></a>
 ### The `state_t` datatype
 
-This datatype represents what is the present "state" of the [object](#Objects) of interest in the application.\
+This data type represents what is the present "state" of the [object](#Objects) of interest in the application.\
 These states are as follows:
 
-* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype, and need to be in the `open` state for the user to successfully [go](#cmd) from one `location` to another. Conversely, the `closed` state prohibits  the user from doing so.
+* `open` or `closed` - These states are only valid for doors. Doors are of `visible_object` datatype and need to be in the `open` state for the user to successfully [go](#cmd) from one `location` to another. Conversely, the `closed` state prohibits the user from doing so.
 
 * `confined` or `unrestricted` - These states are only valid for stages, which have data type `location`. The `confined` state means that the user is unable to move from that `location`. If the stage has an `unrestricted` state, then the user is able to move from that stage at their leisure.
 
-* `solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle from the user, the state is to be changed to `solved`.
+* `solved` or `unsolved` - These states are only valid for puzzles. If the puzzle is incomplete, then it has an `unsolved` state. Upon the completion of a puzzle by the user, the state is to be changed to `solved`.
 
-* `hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `visible` state after completion of all the puzzle for its corresponding stage. If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the `get` command.
+* `hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `revealed` state after completion of all the puzzles for their corresponding stage. If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the `get` command.
 
 * `used` or `unused` - These states are only valid for hints for puzzles. If the user asks for a hint when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user receives. 
 
-* `regular` - This state is a generic state that has no physical significance or meaning.
+* `regular` - This state is a generic state that has no particular significance or meaning.
 
 # <a name="Objects"></a>
 ## The Object Structure
 
 An 'object' datatype is comprised of 6 fields. In order, they are:
-* `const char *description` - If this is a [visible object](#type_t) type, then this is the description returned via the [look around](#cmd) command.
-* `const char *tag` - This string is used as the sort form of the `description` field. In order to interact with an object, the user must enter a command in the terminal, and use the object's `tag` as an argument. Example usage: `use <silver_key>` where the user is to `use` an object that has the tag of `silver_key`. 
+* `const char *description` - If this is a [visible object](#type_t) type, then this is the description returned via the [look around](#cmd) command. For [usable objects](#type_t), this description is shown once they are in the user's bag.
+* `const char *tag` - This string is used as an abbreviation of the `description` field to refer to a specific object. In order to interact with an object, the user must enter a command in the terminal, and use the object's `tag` as an argument. Example usage: `use <silver_key>` where the user is to `use` an object that has the tag of `silver_key`. 
 * `type_t type` - This field specifies the object's [type](#type_t).
 * `state_t state` - This field specifies the object's [state](#State_t).
 * `const char *detailed_description` - This string is returned when the user [examines](#cmd) it. This string is to provide detail about the object, which may be a clue to solving a puzzle. If the object is of type hint, then this field must be used as a hint for a particular puzzle.
@@ -92,18 +92,18 @@ The main function will run a continuous loop that will run as long as one of the
 After launching the application, the user is taken to a main menu where they have a choice of executing 10 commands. This input is received from the `get_input(void)` function.\
 The input that the user provides is then sent to `parse_and_execute(char * input)` function.\
 `parse_and_execute(char * input)`
-First, the input is separated into tokens, whitespace as a delimiter. Typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
+First, the input is separated into tokens using whitespace as a delimiter. A typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
 
 <a name = "cmd"></a>
 ### Commands
 
-* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, then depending if the user is in `stage 2`, a `hidden` object will have its `detailed description` displayed. Return Values: Null
+* `look` - Description: Invokes `execute_look(const char *arg)`, which does the following based on the value of `arg`. If `arg` is equal to `around` then the screen will display all `visible` object types in the user's given `location`. If `arg` is equal to `closely`, and if the user is in `stage 2`, a `hidden` object will have its `detailed description` displayed relating to the fourth puzzle. Return Values: Null
 
 * `examine` - Description: Invokes `execute_examine(const char *arg)` which prints the `detailed_description` of an `object` with that has its `tag` equal to `arg`. Return Values: Null 
 
 * `go` - Description: Invokes `execute_go(const char *arg)` which will change the `location` of the `actor` to that of `arg` if the following conditions are met: 1) There exists an `object` with its `tag` equal to `arg`. 2) The `type` of that object is of type `location`. 3) The new location is different than the `location` of the `actor`. 4) The state of the current location is `unrestricted`. Return Values: Null
 
-* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`. In order for an object to be "moved" it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. The default value of the `location` of all objects with type `usable_object` is otherwise NULL. Return Values: Null 
+* `get` - Description: Invokes `execute_get(const char *arg)` which will "move" an object that has a `tag` equal to `arg` into the user's `bag`. In order for an object to be "moved", it must be a `usable_object` type. An object is "moved" via setting its `location` to that of the `actor`. The default value of the `location` of all objects with the type `usable_object` is otherwise NULL. Return Values: Null 
 
 <a name = "use"></a>
 * `use` - Description: Invokes `execute_use(const char *arg)` which will check that an object which has a `tag` equal to `arg`, is of type `usable_object`, and that the object is in the user's `bag` (See `get` function above). Return Values: Null
@@ -114,4 +114,4 @@ First, the input is separated into tokens, whitespace as a delimiter. Typical in
 
 * `help` - Description: Invokes `execute_help(void)` which prints out a table of the common commands a user may enter. Return Values: Null
 
-* `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may go. 
+* `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may be able to go to. 

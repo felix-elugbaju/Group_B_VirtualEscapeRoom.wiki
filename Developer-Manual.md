@@ -60,7 +60,7 @@ These states are as follows:
 
 * `hidden` or `revealed` - These states are only valid for keys. Keys can only be in the `revealed` state after completion of all the puzzles for their corresponding stage. If the puzzles are not completely solved in the stage, then the key will remain in the `hidden` state. Keys in the `hidden` state may not be obtained by the user via the `get` command.
 
-* `used` or `unused` - These states are only valid for hints for puzzles. If the user asks for a hint when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completion of the Virtual Escape Room, these amount of hints in the `used` shall impact the final prize the user receives. 
+* `used` or `unused` - These states are only valid for hints for puzzles. If the user asks for a hint when they are solving a puzzle, the puzzle's corresponding hint will change from state `unused` (default) to `used`. Upon completing each stage, the number of hints in the `used` state shall impact the stage prize the user receives. 
 
 * `regular` - This state is a generic state that has no particular significance or meaning.
 

@@ -38,7 +38,7 @@ This datatype represents what "type" of [object](#Objects) exists in the applica
 There are 7 types of objects in this application.
 
 * type `location` - Corresponds to a stage in which the user is permissible to visit.
-* type `visible_object` - Corresponds to visible object in which the user may observe via the [Look Around Command](#cmd).
+* type `visible_object` - Corresponds to visible object in which the user may observe via the ["look around"](#cmd) command.
 * type `hidden_object` - These type of objects can only be accessed via examining its parent `visible object` and then performing additional
 commands, which are given in the parent object's [detailed_description](#Objects).
 * type `usable_object` - Corresponds to objects that are [usable](#use).

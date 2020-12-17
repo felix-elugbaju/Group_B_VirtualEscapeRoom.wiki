@@ -40,7 +40,7 @@ You can interact with the items with each of the following commands:
 
 - `open`: Attempt to open a door
 
-- `read`: Attempt to read a letter
+In addition, there are hidden commands that are revealed after you examine particular objects.
 
 ### Other Commands
 
@@ -48,9 +48,6 @@ You can interact with the items with each of the following commands:
 
 - `help`: Prints a list of available commands and descriptions
 
-- `ask help`: Same as `help`
-
-- `hint`: Prints a useful hint relevant to the current room
 
 - `bag`: Prints the current contents of your bag
 

@@ -92,7 +92,12 @@ The main function will run a continuous loop that will run as long as one of the
 After launching the application, the user is taken to a main menu where they have a choice of executing 10 commands. This input is received from the `get_input(void)` function.\
 The input that the user provides is then sent to `parse_and_execute(char * input)` function.\
 `parse_and_execute(char * input)`
-First, the input is separated into tokens using whitespace as a delimiter. A typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. The other 10 commands are managed in the `execution.c` file.
+First, the input is separated into tokens using whitespace as a delimiter. A typical input is two tokens. The first token is known as the `command`, and the second token is known as the `arg`. If the parser receives the `quit` command, the application will exit gracefully, and then quit. 
+
+### Obtaining an object based on `arg`
+For many commands, it is necessary that the `arg` is to be a `tag` of one of the objects defined in the application. In order to get an `object` with the matching `tag`, the `arg` is then passed to the `OBJECT_t *get_object(const char *arg)` function. This function invokes the `bool has_tag(OBJECT_t*obj, const char *arg)` which will test an `OBJECT *obj` to see if its `tag` is equal to `arg`. If so, then this function returns `true`, and `get_object` returns the `object` that was passed to the `has_tag` function.
+
+These other 10 commands are managed in the `execution.c` file.
 
 <a name = "cmd"></a>
 ### Commands

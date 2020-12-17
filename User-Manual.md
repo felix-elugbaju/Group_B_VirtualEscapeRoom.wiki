@@ -51,8 +51,10 @@ In addition, there are hidden commands that are revealed after you examine parti
 
 - `bag`: Prints the current contents of your bag
 
+- `map`: Prints a map of the escape room world
+
 - `quit`: Immediately terminates the program
 
 ## Solving Puzzles
 
-Puzzles are sections of the game which are triggered by room and object specific actions. Once a puzzle is triggered, an attempt can be made at a solution. Multiple attempts can be made, in case a previous attempt is unsuccessful. Each puzzle has its own set of commands necessary to interact with it.
+Puzzles are sections of the game which are triggered by room and object specific actions. Once a puzzle is triggered, an attempt can be made at a solution. Multiple attempts can be made, in case a previous attempt is unsuccessful. Each puzzle has its own set of commands necessary to interact with it. In addition, the user may ask for a hint if they get stuck, but be warned! Every hint used when solving the puzzle will reduce your reward upon completion of the stage. Solve all three stages to win!

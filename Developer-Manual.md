@@ -84,6 +84,18 @@ For a broad overview of the mechanics of this game, please see the [User Manual]
 ### The `main()` function
 The main function will run a continuous loop that will run as long as one of the `locations` has a state of `confined`, and as long as the user does not enter the `quit` command. If the program is unable to access the user input, then the application will quit and exit graciously.
 
+### Completing stages, the get_reward function and completing the game. 
+In order to proceed from one stage to the next, the user must solve puzzles as defined in the User Manual.\
+The user may solve these puzzles with, or without using a `hint`. However, to incentivize not using hints,\
+at the end of each stage, the user will receive a reward. At the end of every puzzle, the application\
+checks to see if all the puzzles in the particular stage the user is on are solved.\
+If so, the application will set the state of the `key` to that particular stage from `hidden` to\
+`revealed.` In addition, it shall invoke the get_reward(int stage) function, that counts all the hints\
+corresponding to the stage the user is on that are in the `used` state. If the amount of hints used is\
+0, then the user receives the gold award. The more hints that are used, the less prestigious award the user receives\
+for that level.
+
+
 <a name = "CLI"></a>
 ## The Command Line Interface
 

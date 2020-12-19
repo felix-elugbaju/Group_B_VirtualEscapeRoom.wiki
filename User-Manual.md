@@ -47,9 +47,9 @@ You will need to solve the room's puzzles in order to proceed to the next room, 
 
 You can interact with the items with each of the following commands:
 
-- `look`: Show different information based on the current stage
 
-- `examine`: Show detailed info about the object
+- `examine`: Show detailed info about the object. Note that an object may have a two word separated by an underscore i.e silver_key counts
+as a single object.
 
 - `go`: Moves the player to a room (if possible)
 
@@ -59,20 +59,17 @@ You can interact with the items with each of the following commands:
 
 - `open`: Attempt to open a door
 
-In addition, there are hidden commands that are revealed after you examine particular objects.
-
-### Other Commands
-
 - `look around`: Prints a list of items in the current room
 
 - `help`: Prints a list of available commands and descriptions
-
 
 - `bag`: Prints the current contents of your bag
 
 - `map`: Prints a map of the escape room world
 
 - `quit`: Immediately terminates the program
+
+In addition, there are hidden commands that are revealed after you examine particular objects.
 
 ## Solving Puzzles
 

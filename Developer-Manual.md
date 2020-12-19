@@ -2,6 +2,7 @@
 
 # Table of Contents
 1. [Software Requirements](#Requirements)
+2. [Software Design](#Design)
 2. [Build Instructions](#Build)
 3. [Preliminary DataTypes](#Types)
 4. [The Object Structure](#Objects)
@@ -53,7 +54,7 @@ to use them sparingly. [Low]
 17. Some doors might contain multiple locks, and as such, will require the player to acquire
 the corresponding number of keys and/or codes. [Low]
 
-<a name = "Testing></a>
+<a name = "Desgign></a>
 ## Testing Strategy
 
 

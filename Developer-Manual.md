@@ -15,6 +15,31 @@ Requirements are classified into three broad categories:
 * High: Requirements with a slightly lower priority than Critical. The software will be able to function without these requirements, but these are considered valuable additions.
 * Low: These are general improvements to the software and is considered the lowest priority requirements. The completion of these requirements doesn’t affect the playability of the game as much, and the software is fully functional even without these requirements. These are mostly part of release 2 of the software.
 
+Release 1 will emphasize designing the layout of a single stage with three different challenges. In this release, the game will end when the player successfully solves all three challenges and opens the lock on the door.
+1. The game shall be playable by a single player. [Critical]
+2. The game shall feature cross-platform capabilities. [Critical]
+3. Every stage shall contain a fixed number (3 to 7) of objects. [Critical]
+4. The player shall be able to interact with objects using the command-line interface (CLI).
+[Critical]
+5. The software shall be able to get, parse, and execute any command from the player in the
+form of <command> <arg>. [Critical]
+6. The command "ask help" shall display a list of common commands. [High]
+* Some example commands may be:
+* “examine <objects>”
+* “listen <sounds>”
+* “get <item>”
+* “use <key/code>”
+7. The command "ask hint" will provide a hint towards the solution. [High]
+8. Examining an object will give further information that may lead to unique commands.
+[High]
+9. Common commands, when applicable, shall return suitable results. In contrast, unique
+commands are situation specific and shall only work once certain conditions are satisfied.
+[Critical]
+10. The parsing of unsuited commands will be associated with a suitable message indicating
+that the player is doing something wrong. [Low]
+11. Deciphering all secret messages and solving puzzles and/or riddles in a stage shall give
+access to a key or a code. [Critical]
+12. Using the correct key or code on the lock shall open the corresponding door. [Critical]
 
 <a name = "Build"></a>
 ## Build instructions

@@ -10,6 +10,17 @@
 
 - [Solving Puzzles](#solving-puzzles)
 
+<a name = "Build"></a>
+## Build instructions
+
+As specified in the `README`
+
+In order to compile the program:
+
+Open the command prompt
+
+Navigate to the root directory of the project
+
 ## Introduction
 
 You will play as a person locked in a room filled with interesting objects (tables, letters, clocks, graffiti, etc.) that you can freely interact with. Each object and its distinct features conceal puzzles, riddles, and hidden messages in the room. You will have to examine objects, gather hints, and piece clues together in order to gain access to a key or code that will open the lock on the door. The key objective of the game is to overcome diverse challenges in order to leave the room through an unlocked door.

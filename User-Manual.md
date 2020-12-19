@@ -2,6 +2,8 @@
 
 ## Table of Contents
 
+- [Build Instructions](#build)
+
 - [Introduction](#introduction)
 
 - [Moving Stages & How to Escape](#moving-stages--how-to-escape)

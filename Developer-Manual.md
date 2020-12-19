@@ -9,7 +9,8 @@
 5. [The Command Line Interface](#CLI)
 
 <a name = "Requirements"></a>
-Requirements are classified into three broad categories:
+## Software Requirements
+Requirements are classified into three broad categories:\
 ▪ Critical: Requirements that are vital for the proper functional behavior of the software and included with release 1 of the software.
 ▪ High: Requirements with a slightly lower priority than Critical. The software will be able to function without these requirements, but these are considered valuable additions.
 ▪ Low: These are general improvements to the software and is considered the lowest priority requirements. The completion of these requirements doesn’t affect the playability of the game as much, and the software is fully functional even without these requirements. These are mostly part of release 2 of the software.

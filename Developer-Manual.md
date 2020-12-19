@@ -1,12 +1,12 @@
 # The Developer Manual
 
 # Table of Contents
-0. [Software Requirements](#Requirements)
-1. [Build Instructions](#Build)
-2. [Preliminary DataTypes](#Types)
-3. [The Object Structure](#Objects)
-4. [Game Mechanics](#Play)
-5. [The Command Line Interface](#CLI)
+1. [Software Requirements](#Requirements)
+2. [Build Instructions](#Build)
+3. [Preliminary DataTypes](#Types)
+4. [The Object Structure](#Objects)
+5. [Game Mechanics](#Play)
+6. [The Command Line Interface](#CLI)
 
 <a name = "Requirements"></a>
 ## Software Requirements
@@ -52,6 +52,12 @@ The second release will focus on creating multiple stages in the game and genera
 to use them sparingly. [Low]
 17. Some doors might contain multiple locks, and as such, will require the player to acquire
 the corresponding number of keys and/or codes. [Low]
+
+<a name = "Testing></a>
+## Testing Strategy
+
+
+
 
 <a name = "Build"></a>
 ## Build instructions

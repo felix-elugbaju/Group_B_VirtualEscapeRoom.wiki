@@ -45,7 +45,7 @@ access to a key or a code. [Critical]
 12. Using the correct key or code on the lock shall open the corresponding door. [Critical]
 
 
-Release 2:\
+<b>Release 2:</b>\
 The second release will focus on creating multiple stages in the game and general improvements to the software.
 13. Opening the door of one stage will lead to the next stage of the game. [High]
 14. The game will have three stages in total. [High]
@@ -54,6 +54,11 @@ The second release will focus on creating multiple stages in the game and genera
 to use them sparingly. [Low]
 17. Some doors might contain multiple locks, and as such, will require the player to acquire
 the corresponding number of keys and/or codes. [Low]
+
+<b>Changes to Software Requirements</b>
+7. The "Ask Hint" Command was removed in lieu of allowing the user to ask for a hint while they are solving the puzzle.
+The reason for this is provide a hint tailored towards a specific puzzle, which is more useful. 
+16. Instead of using a fixed number of times a user can ask for a hint, a reward system was implemented at the end of every stage. Using no hints earns the "gold" award, while using all the hints for the puzzle earns the "Lost Explorer" award. The reason for this change was to make completing the entire escape room easier for the user. 
 
 <a name = "Design"></a>
 ## Software Design

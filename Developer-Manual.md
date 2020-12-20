@@ -239,5 +239,8 @@ This test passed and the result is
 test/test.c:110:test_object_has_tag_function_wrong_tag:`PASS`
 
 All the test cases created pass. We ran a total of 8 tests for the program.  
-To run the tests, see the make file, and run "test.out" file in the bin folder after creating that executable.  
+To run the tests, while in the project root directory, 
+1. Use "make test" or "make all" to create the "test.exe" binary
+2. Navigate to the bin directory using "cd bin"
+3. Run the "test.exe" file using the ./test.exe command in the bin folder after creating that executable.  
 To see the test results, go to the program_output folder and check the "test_result.txt" file containing the results of the different tests that we performed.

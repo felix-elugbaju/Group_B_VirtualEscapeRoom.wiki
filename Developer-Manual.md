@@ -58,7 +58,9 @@ the corresponding number of keys and/or codes. [Low]
 <a name = "Design"></a>
 ## Software Design
 
-The design of the entire project is divided into four primary phases, namely Input Handling, Command Execution, Challenge Creation, and\ Passage Connection. Each of these phases correspond to a milestone that we intend to reach after the completion of the required subgoals,\ defined by the processes in the flow chart. In the following sections, we will explain these four phases in order, along with their\ functionalities and specific functions to be implemented in each phase.
+The design of the entire project is divided into four primary phases, namely Input Handling, Command Execution, Challenge Creation, and\ Passage Connection. Each of these phases correspond to a milestone that we intend to reach after the completion of the required subgoals,\ defined by the processes in the flow chart. In the following sections, we will explain these four phases in order, along with their\ functionalities and specific functions to be implemented in each phase. This is shown in the flowchart below
+
+![](https://user-images.githubusercontent.com/22461899/102716939-ad083c80-42a4-11eb-8073-e572c2227884.png)
 
 
 

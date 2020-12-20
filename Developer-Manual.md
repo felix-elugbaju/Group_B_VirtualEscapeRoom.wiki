@@ -46,15 +46,15 @@ access to a key or a code. [Critical]
 
 
 <b>Release 2:</b>\
-The second release will focus on creating multiple stages in the game and general improvements to the software.
-13. Opening the door of one stage will lead to the next stage of the game. [High]
-14. The game will have three stages in total. [High]
-15. Each stage will be more difficult than the previous one. [High]
+The second release will focus on creating multiple stages in the game and general improvements to the software.  
+13. Opening the door of one stage will lead to the next stage of the game. [High]  
+14. The game will have three stages in total. [High]  
+15. Each stage will be more difficult than the previous one. [High]  
 16. The total number of hints will be less than the total number of stages to encourage players
-to use them sparingly. [Low]
+to use them sparingly. [Low]  
 17. Some doors might contain multiple locks, and as such, will require the player to acquire
-the corresponding number of keys and/or codes. [Low]
-
+the corresponding number of keys and/or codes. [Low]  
+  
 <b>Changes to Software Requirements</b>
 7. The "Ask Hint" Command was removed in lieu of allowing the user to ask for a hint while they are solving the puzzle.
 The reason for this is provide a hint tailored towards a specific puzzle, which is more useful. 

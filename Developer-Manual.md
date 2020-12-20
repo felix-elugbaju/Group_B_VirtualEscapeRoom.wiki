@@ -26,12 +26,12 @@ Release 1 will emphasize designing the layout of a single stage with three diffe
 [Critical]
 5. The software shall be able to get, parse, and execute any command from the player in the
 form of "command arg" (without the quotes). [Critical]
-6. The command "ask help" shall display a list of common commands. [High]
+6. The command "help" shall display a list of common commands. [High]
 * Some example commands may be:
-* “examine <objects>”
-* “listen <sounds>”
-* “get <item>”
-* “use <key/code>”
+* “examine objects”
+* "open door"
+* “get item”
+* “use key/code”
 7. The command "ask hint" will provide a hint towards the solution. [High]
 8. Examining an object will give further information that may lead to unique commands.
 [High]

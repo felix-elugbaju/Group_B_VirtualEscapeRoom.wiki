@@ -198,9 +198,9 @@ These other 10 commands are managed in the `execution.c` file.
 <a name = "Testing"></a>
 ## Testing strategy
 The strategy we used for this testing is the black box testing which is a functional unit testing method. 
-We were testing different functions especially the non-void functions that returns a value and requires an or some arguments. We didn't test the void functions since most of them require user input.
+We were testing different functions especially the non-void functions that return a value and require one or more arguments. We didn't test the void functions since most of them require user input.
 
-Our unit testing made use of the unity testing framework which is written in C and is a good testing framework for projects written in C. We made use of one of unity's numerical assertions for integers function which is this function
+Our unit testing made use of the Unity testing framework which is written in C and is a good testing framework for projects written in C. We made use of one of the unity's numerical assertions for integers function which is this function
 
 `TEST_ASSERT_EQUAL_INT(expected, actual)`
 
@@ -208,19 +208,18 @@ Our unit testing made use of the unity testing framework which is written in C a
 
 `actual`: The function or the variable to be tested.
 
-The function compares the actual and the expected and check if they are equal to determine if the test passed or failed.
-We tested each function with the right input to see if it passes and then the wrong input to see if it will fail. 
-we changed our expected values in both cases.
+The function compares the actual and expected results and checks if they are equal to determine if the test passed or failed.
+We tested each function with the right input to see if it passed and then the wrong input to see if it failed. Expected values were modified in each case to see if what we expected matched the actual results.
 * For example
-  This test if there is a tag called clock for the clock object
+  This tests if there is a tag called clock for the clock object
 ```C
   void test_object_has_tag_function_correct_tag(void)
   {
      TEST_ASSERT_EQUAL_INT(1, object_has_tag(clock, "clock"));
   }
 ```
-The expected is 1 and the actual is the function object_has_tag(clock, "clock") which should return 1 since there is a tag called clock for the clock object.
-This test should pass when the expected and actual are compared
+The expected returned value is 1 and the actual value returned is the function object_has_tag(clock, "clock") which should return 1 since there is a tag called clock for the clock object.
+This test should pass when the expected and actual results are compared
 This test passed and the result is
 
 test/test.c:108:test_object_has_tag_function_correct_tag:`PASS`
@@ -233,11 +232,12 @@ void test_object_has_tag_function_wrong_tag(void)
    TEST_ASSERT_EQUAL_INT(0, object_has_tag(clock, "wine"));
 }
 ```
-The expected is 0 and the actual is the function object_has_tag(clock, "wine") which should return 0 since there is a no tag called clock for the clock object.
-This test should pass when the expected and actual are compared
+The expected result is 0 and the actual result is the function object_has_tag(clock, "wine") which should return 0 since there is no tag called clock for the clock object.
+This test should pass when the expected and actual results are compared
 This test passed and the result is
 
 test/test.c:110:test_object_has_tag_function_wrong_tag:`PASS`
 
-All the test we did pass we ran 8 tests for the program.
-To see the test results after running the make file go to the program_output folder, there is a file called test_result.txt which contains the results of the different test that we did.
+All the test cases created pass. We ran a total of 8 tests for the program.
+To run the tests, see the make file, and run "test.out" file in the bin folder after creating that executable.
+To see the test results, go to the program_output folder and check the "test_result.txt" file containing the results of the different tests that we performed.

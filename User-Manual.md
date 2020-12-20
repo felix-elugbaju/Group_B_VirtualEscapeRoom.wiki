@@ -39,7 +39,8 @@ The game is text based, and is played by entering commands, sometimes followed b
 
 ## Moving Stages & How to Escape
 
-You will need to solve the room's puzzles in order to proceed to the next room, or finish the game in the case of the final room. When entering a room initially, you'll see a description of the room, as well as some items in that room. You can interact with the items in the room by typing commands. To escape a room, you'll need to acquire a key, which will be hidden behind puzzles. Instructions for puzzles will appear when the puzzle is triggered. Rooms might require multiple puzzles to be solved in order to get a key.
+You will need to solve the room's puzzles in order to proceed to the next room, or finish the game in the case of the final room. When entering a room initially, you'll see a description of the room, as well as some items in that room. You can interact with the items in the room by typing commands. To escape a room, you'll need to acquire a key, which will be hidden behind puzzles. Instructions for puzzles will appear when the puzzle is triggered. Rooms might require multiple puzzles to be solved in order to get a key. To move from stage to stage you must perform the actions (in this order): `get` key, `use` key, `open` door, `go` stageX, where "key" is the name of the particular key you receive in the stage, door is the type of door that you see in the stage, and stageX is the stage you wish to go to. All the stages are visible by the `map` command.
+
 
 ## Menu navigation
 

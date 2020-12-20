@@ -191,9 +191,9 @@ These other 10 commands are managed in the `execution.c` file.
 <a name = "Testing"></a>
 ## Testing strategy
 The strategy we used for this testing is the black box testing which is a functional unit testing method. 
-We were testing different functions especially the non-void functions that returns a value and required an or some arguments. We didn't test the void functions since most of them required user input.
+We were testing different functions especially the non-void functions that returns a value and requires an or some arguments. We didn't test the void functions since most of them require user input.
 
-Our unit testing made use of the unity testing framework which is written in C and is a good testing framework for projects written in C. We made use of one of unity's numerical assertions for integers which is this function
+Our unit testing made use of the unity testing framework which is written in C and is a good testing framework for projects written in C. We made use of one of unity's numerical assertions for integers function which is this function
 
 `TEST_ASSERT_EQUAL_INT(expected, actual)`
 
@@ -216,7 +216,7 @@ The expected is 1 and the actual is the function object_has_tag(clock, "clock") 
 This test should pass when the expected and actual are compared
 This test passed and the result is
 
-test/test.c:108:test_object_has_tag_function_correct_tag:PASS
+test/test.c:108:test_object_has_tag_function_correct_tag:`PASS`
 
 
 This test if there is a tag called wine in the clock object
@@ -230,6 +230,6 @@ The expected is 0 and the actual is the function object_has_tag(clock, "wine") w
 This test should pass when the expected and actual are compared
 This test passed and the result is
 
-test/test.c:110:test_object_has_tag_function_wrong_tag:PASS
+test/test.c:110:test_object_has_tag_function_wrong_tag:`PASS`
 
 All the test we did pass we ran 8 tests for the program.

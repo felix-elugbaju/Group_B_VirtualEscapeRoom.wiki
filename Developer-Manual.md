@@ -233,3 +233,4 @@ This test passed and the result is
 test/test.c:110:test_object_has_tag_function_wrong_tag:`PASS`
 
 All the test we did pass we ran 8 tests for the program.
+To see the test results after running the make file go to the program_output folder, there is a file called test_result.txt which contains the results of the different test that we did.

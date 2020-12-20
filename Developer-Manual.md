@@ -17,7 +17,7 @@ Requirements are classified into three broad categories:
 * High: Requirements with a slightly lower priority than Critical. The software will be able to function without these requirements, but these are considered valuable additions.
 * Low: These are general improvements to the software and is considered the lowest priority requirements. The completion of these requirements doesn’t affect the playability of the game as much, and the software is fully functional even without these requirements. These are mostly part of release 2 of the software.
 
-Release 1:\
+<b>Release 1:</b>\
 Release 1 will emphasize designing the layout of a single stage with three different challenges. In this release, the game will end when the player successfully solves all three challenges and opens the lock on the door.
 1. The game shall be playable by a single player. [Critical]
 2. The game shall feature cross-platform capabilities. [Critical]

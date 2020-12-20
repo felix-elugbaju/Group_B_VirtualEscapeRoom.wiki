@@ -35,7 +35,7 @@ You will play as a person locked in a room filled with interesting objects (tabl
 
 Opening one door will lead to a different room with a distinctively different set of objects, interactions, and challenges. Challenges in each room are more difficult than the previously cleared rooms. The game will end when you solve all the mysteries in all rooms and leave through the grand door of the final room.
 
-The game is text-based, and is played by entering commands, sometimes followed by arguments, in the Command-Line Interface. Some helpful commands will be printed at the beginning of the game.
+The game is text-based, and is played by entering commands, sometimes followed by arguments, in the Command-Line Interface (CLI). Some helpful commands will be shown at the beginning of the game. You can try to discover your own commands or ask for help with common commands anytime by typing "help".
 
 ## Moving Stages & How to Escape
 

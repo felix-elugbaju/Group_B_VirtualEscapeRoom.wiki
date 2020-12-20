@@ -3,11 +3,12 @@
 # Table of Contents
 1. [Software Requirements](#Requirements)
 2. [Software Design](#Design)
-2. [Build Instructions](#Build)
-3. [Preliminary DataTypes](#Types)
-4. [The Object Structure](#Objects)
-5. [Game Mechanics](#Play)
-6. [The Command Line Interface](#CLI)
+3. [Build Instructions](#Build)
+4. [Preliminary DataTypes](#Types)
+5. [The Object Structure](#Objects)
+6. [Game Mechanics](#Play)
+7. [The Command Line Interface](#CLI)
+8. [Testing Strategy](#Testing)
 
 <a name = "Requirements"></a>
 ## Software Requirements
@@ -186,3 +187,49 @@ These other 10 commands are managed in the `execution.c` file.
 * `help` - Description: Invokes `execute_help(void)` which prints out a table of the common commands a user may enter. Return Values: Null
 
 * `map` - Description: Invokes `execute_map(void)` which prints out a crude map showing the tags of all the locations the user may be able to go to. 
+
+<a name = "Testing"></a>
+## Testing strategy
+The strategy we used for this testing is the black box testing which is a functional unit testing method. 
+We were testing different functions especially the non-void functions that returns a value and required an or some arguments. We didn't test the void functions since most of them required user input.
+
+Our unit testing made use of the unity testing framework which is written in C and is a good testing framework for projects written in C. We made use of one of unity's numerical assertions for integers which is this function
+
+`TEST_ASSERT_EQUAL_INT(expected, actual)`
+
+`expected`: The result you expect.
+
+`actual`: The function or the variable to be tested.
+
+The function compares the actual and the expected and check if they are equal to determine if the test passed or failed.
+We tested each function with the right input to see if it passes and then the wrong input to see if it will fail. 
+we changed our expected values in both cases.
+* For example
+  This test if there is a tag called clock for the clock object
+```C
+  void test_object_has_tag_function_correct_tag(void)
+  {
+     TEST_ASSERT_EQUAL_INT(1, object_has_tag(clock, "clock"));
+  }
+```
+The expected is 1 and the actual is the function object_has_tag(clock, "clock") which should return 1 since there is a tag called clock for the clock object.
+This test should pass when the expected and actual are compared
+This test passed and the result is
+
+test/test.c:108:test_object_has_tag_function_correct_tag:PASS
+
+
+This test if there is a tag called wine in the clock object
+```C
+void test_object_has_tag_function_wrong_tag(void)
+{
+   TEST_ASSERT_EQUAL_INT(0, object_has_tag(clock, "wine"));
+}
+```
+The expected is 0 and the actual is the function object_has_tag(clock, "wine") which should return 0 since there is a no tag called clock for the clock object.
+This test should pass when the expected and actual are compared
+This test passed and the result is
+
+test/test.c:110:test_object_has_tag_function_wrong_tag:PASS
+
+All the test we did pass we ran 8 tests for the program.

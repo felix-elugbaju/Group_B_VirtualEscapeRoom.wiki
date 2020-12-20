@@ -25,7 +25,7 @@ Release 1 will emphasize designing the layout of a single stage with three diffe
 4. The player shall be able to interact with objects using the command-line interface (CLI).
 [Critical]
 5. The software shall be able to get, parse, and execute any command from the player in the
-form of <command> <arg>. [Critical]
+form of "command arg". [Critical]
 6. The command "ask help" shall display a list of common commands. [High]
 * Some example commands may be:
 * “examine <objects>”

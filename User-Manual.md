@@ -56,7 +56,7 @@ You can interact with the items with each of the following commands:
 - `examine`: Show detailed info about the object. Note that an object may have a two word separated by an underscore i.e silver_key counts
 as a single object.
 
-- `go`: Moves the player to a room (if possible)
+- `go`: Moves to a room (if possible)
 
 - `get`: Moves an item into your bag
 
@@ -64,18 +64,20 @@ as a single object.
 
 - `open`: Attempt to open a door
 
-- `look around`: Prints a list of items in the current room
+- `look around`: Display list of items in the current room
 
-- `help`: Prints a list of available commands and descriptions
+- `help`: Display a list of available commands and descriptions
 
-- `bag`: Prints the current contents of your bag
+- `bag`: Display the current contents of your bag
 
-- `map`: Prints a map of the escape room world
+- `map`: Display a map of the virtual Escape Room world
 
-- `quit`: Immediately terminates the program
+- `quit`: Quit playing the game
 
 In addition, there are hidden commands that are revealed after you examine particular objects.
 
 ## Solving Puzzles
 
-Puzzles are sections of the game which are triggered by room and object specific actions. Once a puzzle is triggered, an attempt can be made at a solution. Multiple attempts can be made, in case a previous attempt is unsuccessful. Each puzzle has its own set of commands necessary to interact with it. In addition, the user may ask for a hint if they get stuck, but be warned! Every hint used when solving the puzzle will reduce your reward upon completion of the stage. Solve all three stages to win!
+Puzzles are sections of the game that are triggered by room and object-specific actions. Once a puzzle is triggered, an attempt can be made at a solution. Multiple attempts can be made if a previous attempt is unsuccessful. Each puzzle has its own set of commands necessary to interact with it. In addition, the user may ask for a hint if they get stuck, but be warned! Every hint used when solving the puzzle will reduce your reward upon completion of the stage. Solve all puzzles in all three stages to win!
+
+Be prepared to start your own interactive journey!!
